@@ -1,0 +1,19 @@
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.toggle-bot-button, .reset-button {
+  background-color: #6200ea;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.toggle-bot-button:hover {
+  background-color: #3700b3;
+}
